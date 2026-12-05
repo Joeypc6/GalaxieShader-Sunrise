@@ -10,16 +10,14 @@ What it does:
 - A night sky with a nebula, stars, planets and auroras in cold biomes, and rare sky events (eclipses, comets, second rainbows) rolled per world day.
 - Volumetric clouds with their own shadows and light shafts, haze that follows the biome, and distant sheet lightning in storms.
 - A mirrored water surface with waves, and rain that darkens the ground and fills reflecting puddles that dry afterwards.
-- Shadows, bloom and auto exposure; lava, soul torches and other sources colour what they light.
+- Shadows, bloom and auto exposure; light sources take their own colour and light their surroundings warmly.
 - Every effect has an option on the Shader Options page.
 
 Install: drop `GalaxieShader.zip` into `shaderpacks/` and pick it on Options > Sunrise Settings > Extras > Sunrise Graphics > Shaders > Shader Packs.
 
 Needs a loader with `customTexture` (Sunrise, Iris); OptiFine does not read the pack's textures.
 
-Known engine gaps, fixed in Sunrise rather than in the pack:
-
-- [sunrise#5016](https://github.com/sunrise-org/sunrise/issues/5016): far water is drawn over far land.
+Differences from the original and known issues are listed in [PARITY.md](https://github.com/Joeypc6/GalaxieShader-Sunrise/blob/main/PARITY.md).
 """
 
 [[screenshots]]
